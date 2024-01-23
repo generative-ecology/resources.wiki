@@ -1,0 +1,1 @@
+[Ettinger, A.K., Chamberlain, C.J., Buonaiuto, D. M., Morales-Castilla, I., Flynn, D.F.B., Savas*, T., Samaha, J. & E. M. Wolkovich. 2020. Winter temperatures predominate in spring phenological responses to warming. Nature Climate Change: 10 (12), 1137-1142](https://temporalecology.org/wp-content/uploads/2023/01/Ettinger2020_Nature.pdf)

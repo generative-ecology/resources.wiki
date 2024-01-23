@@ -1,1 +1,5 @@
-[Ettinger, A.K., Chamberlain, C.J., Buonaiuto, D. M., Morales-Castilla, I., Flynn, D.F.B., Savas*, T., Samaha, J. & E. M. Wolkovich. 2020. Winter temperatures predominate in spring phenological responses to warming. Nature Climate Change: 10 (12), 1137-1142](https://temporalecology.org/wp-content/uploads/2023/01/Ettinger2020_Nature.pdf)
+[Fergus J Chadwick, Daniel T Haydon, Dirk Husmeier, Otso Ovaskainen, Jason Matthiopoulos. 2023.  LIES of omission: complex observation processes in ecology.  Trends in Ecology and Evolution.](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(23)00276-8)
+
+[Ettinger, A.K., Chamberlain, C.J., Buonaiuto, D. M., Morales-Castilla, I., Flynn, D.F.B., Savas, T., Samaha, J. & E. M. Wolkovich. 2020. Winter temperatures predominate in spring phenological responses to warming. Nature Climate Change: 10 (12), 1137-1142](https://temporalecology.org/wp-content/uploads/2023/01/Ettinger2020_Nature.pdf)
+
+[Eliseo Strinella, Davide Scridel, Mattia Brambilla, Christian Schano, Fränzi Korner-Nievergelt. 2020. Potential sex-dependent effects of weather on apparent survival of a high-elevation specialist.  Scientific Reports.  Volume 10, Article number: 8386](https://www.nature.com/articles/s41598-020-65017-w)

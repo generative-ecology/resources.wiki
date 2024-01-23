@@ -1,6 +1,6 @@
 # General Tutorials
 
-[Michael Betancourt's writing on probability theory, Bayesian inference, and generative modeling](https://betanalpha.github.io/writing/)
+* [Michael Betancourt's writing on probability theory, Bayesian inference, and generative modeling](https://betanalpha.github.io/writing/)
 
 # Ecology Tutorials
 
@@ -11,4 +11,4 @@
 
 # Blogs
 
-[Andrew MacDonald's blog](https://aammd.github.io/blog.html)
+* [Andrew MacDonald's blog](https://aammd.github.io/blog.html)

@@ -4,4 +4,4 @@
 
 [Eliseo Strinella, Davide Scridel, Mattia Brambilla, Christian Schano, Fränzi Korner-Nievergelt. 2020. Potential sex-dependent effects of weather on apparent survival of a high-elevation specialist.  Scientific Reports.  Volume 10, Article number: 8386](https://www.nature.com/articles/s41598-020-65017-w)
 
-[Auger-Méthé, M., K. Newman, D. Cole, F. Empacher, R. Gryba, A. A. King, V. Leos-Barajas, J. Mills Flemming, A. Nielsen, G. Petris, and L. Thomas. 2021. A guide to state–space modeling of ecological time series. Ecological Monographs 91(4):e01470. [10.1002/ecm.1470](https://doi.org/10.1002/ecm.1470)](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/ecm.1470)
+[Auger-Méthé, M., K. Newman, D. Cole, F. Empacher, R. Gryba, A. A. King, V. Leos-Barajas, J. Mills Flemming, A. Nielsen, G. Petris, and L. Thomas. 2021. A guide to state–space modeling of ecological time series. Ecological Monographs 91(4):e01470.](https://doi.org/10.1002/ecm.1470)

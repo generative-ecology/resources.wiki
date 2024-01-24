@@ -12,3 +12,9 @@
 # Blogs
 
 * [Andrew MacDonald's blog](https://aammd.github.io/blog.html)
+
+# Books
+
+* [Bayesian Data Analysis by Gelman et al.](http://www.stat.columbia.edu/~gelman/book/)
+* [Bayesian Models: A statistical primer for ecologists by Hobbs & Hooten](https://press.princeton.edu/books/hardcover/9780691159287/bayesian-models)
+* [Ecological Forecasting by Dietz](https://press.princeton.edu/books/hardcover/9780691160573/ecological-forecasting)

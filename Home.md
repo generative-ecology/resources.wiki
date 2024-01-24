@@ -5,3 +5,5 @@ Welcome to the Generative Ecology Wiki where you'll find resources for learning 
 [Ecology Papers Using Bayesian Generative Modeling](https://github.com/generative-ecology/resources/wiki/Ecology-Papers-Using-Bayesian-Generative-Modeling)
 
 [Related Communities](https://github.com/generative-ecology/resources/wiki/Related-Communities)
+
+[Frequently Asked Questions (FAQ)](https://github.com/generative-ecology/resources/wiki/Frequently-Asked-Questions-(FAQ))

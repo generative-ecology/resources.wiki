@@ -3,3 +3,5 @@
 [Ettinger, A.K., Chamberlain, C.J., Buonaiuto, D. M., Morales-Castilla, I., Flynn, D.F.B., Savas, T., Samaha, J. & E. M. Wolkovich. 2020. Winter temperatures predominate in spring phenological responses to warming. Nature Climate Change: 10 (12), 1137-1142](https://temporalecology.org/wp-content/uploads/2023/01/Ettinger2020_Nature.pdf)
 
 [Eliseo Strinella, Davide Scridel, Mattia Brambilla, Christian Schano, Fränzi Korner-Nievergelt. 2020. Potential sex-dependent effects of weather on apparent survival of a high-elevation specialist.  Scientific Reports.  Volume 10, Article number: 8386](https://www.nature.com/articles/s41598-020-65017-w)
+
+[Auger-Méthé, M., K. Newman, D. Cole, F. Empacher, R. Gryba, A. A. King, V. Leos-Barajas, J. Mills Flemming, A. Nielsen, G. Petris, and L. Thomas. 2021. A guide to state–space modeling of ecological time series. Ecological Monographs 91(4):e01470. [10.1002/ecm.1470](https://doi.org/10.1002/ecm.1470)](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/ecm.1470)
